@@ -1,5 +1,8 @@
 # CSE-Research
 
+<p align="center"><a href="https://nnrepair.streamlit.app"><img src="docs/demo/demo.gif" alt="Demo" width="880"></a><br><sub><a href="docs/demo/demo.mp4">Full-quality video (MP4)</a></sub></p>
+
+
 Two research artifacts from the compilers and program-analysis group at IIT
 Kanpur, each with a deployed application built on top of it.
 
